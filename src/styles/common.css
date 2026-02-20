@@ -1,0 +1,44 @@
+/* Button with custom green background color */
+.btn-green {
+  background-color: #30364F;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-green:hover {
+  background-color: #ACBAC4;
+}
+
+/* Button styling with padding and border-radius */
+.btn-styled {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Button with light beige background color */
+.btn-beige {
+  background-color: #E1D9BC;
+  color: #333;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-beige:hover {
+  background-color: #d4cda8;
+}
+
+/* Navbar background color */
+.navbar-bg {
+  background-color: #F0F0DB;
+}
+
+/* Navbar text color */
+.navbar-text {
+  color: #30364F;
+}
