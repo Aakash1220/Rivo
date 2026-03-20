@@ -42,3 +42,47 @@
 .navbar-text {
   color: #30364F;
 }
+
+/* Common Button Base Styling */
+.btn-base {
+  padding: 12px 32px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-base:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Text Utilities */
+.heading-lg {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.heading-md {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.text-muted {
+  color: #4a5568;
+}
+
+.text-dark {
+  color: #1a202c;
+}
+
+/* Container utilities */
+.container-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
